@@ -1,0 +1,183 @@
+/* Google Font (optional but recommended) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background Gradient */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Glass Card */
+form {
+    width: 320px;
+    padding: 25px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    color: white;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Labels */
+label {
+    display: block;
+    text-align: left;
+    margin: 8px 0 4px;
+    font-size: 14px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin-bottom: 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Input Focus Effect */
+input:focus {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* Buttons */
+button {
+    padding: 10px 15px;
+    margin: 8px 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Calculate Button */
+button[type="submit"] {
+    background: #00c9ff;
+    color: white;
+}
+
+/* Reset Button */
+button[type="button"] {
+    background: #ff4b5c;
+    color: white;
+}
+
+/* Button Hover */
+button:hover {
+    transform: scale(1.1);
+    opacity: 0.9;
+}
+
+/* Result Box */
+div {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    animation: slideUp 0.5s ease;
+}
+
+/* Result Text */
+p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* Error */
+p[style] {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Responsive Design ===== */
+
+
+@media (max-width: 480px) {
+    form {
+        width: 90%;
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    input {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    button {
+        width: 100%;
+        margin: 6px 0;
+    }
+
+    div {
+        font-size: 13px;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    form {
+        width: 70%;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
+
+@media (min-width: 769px) {
+    form {
+        width: 350px;
+    }
+}
